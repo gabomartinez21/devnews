@@ -1,0 +1,41 @@
+{
+  "react": [
+    "https://react.dev/feed.xml",
+    "https://reactnative.dev/blog/rss.xml",
+    "https://dev.to/feed/tag/react",
+    "https://dev.to/feed/tag/reactnative"
+  ],
+  "typescript": [
+    "https://devblogs.microsoft.com/typescript/feed/",
+    "https://dev.to/feed/tag/typescript"
+  ],
+  "node": [
+    "https://nodejs.org/en/feed/blog.xml",
+    "https://dev.to/feed/tag/node"
+  ],
+  "python": [
+    "https://pycoders.com/feed",
+    "https://realpython.com/atom.xml",
+    "https://planetpython.org/rss20.xml",
+    "https://dev.to/feed/tag/python"
+  ],
+  "fastapi": [
+    "https://fastapi.tiangolo.com/release-notes/index.xml",
+    "https://dev.to/feed/tag/fastapi"
+  ],
+  "algorithms": [
+    "https://dev.to/feed/tag/algorithms",
+    "https://www.infoq.com/development/rss/"
+  ],
+  "product_design": [
+    "https://uxdesign.cc/feed",
+    "https://www.smashingmagazine.com/feed/"
+  ],
+  "general": [
+    "https://news.ycombinator.com/rss",
+    "https://github.blog/changelog/feed/",
+    "https://martinfowler.com/feed.atom",
+    "https://changelog.com/news/feed",
+    "https://www.infoq.com/development/rss/"
+  ]
+}
